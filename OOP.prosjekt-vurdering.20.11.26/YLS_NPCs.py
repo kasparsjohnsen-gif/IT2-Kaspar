@@ -1,6 +1,5 @@
 from pathlib import Path
 from YLS_Items import *
-from YLS_Base_stats import *
 import random as r
 
 BASE_DIR = Path(__file__).parent

@@ -1,6 +1,4 @@
 import random as r
-from YLS_Base_stats import *
-from YLS_Items import *
 from YLS_NPCs import *
 
 def view_inventory(inventory):
